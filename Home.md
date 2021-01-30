@@ -2,4 +2,4 @@ Welcome to the SoundOcean wiki!
 
 [SoundOcean Live]()
 
-+ [MVP List](MVP List)
++ [MVP List](MVP-List)
