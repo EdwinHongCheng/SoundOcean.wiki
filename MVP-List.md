@@ -7,30 +7,30 @@ SoundOcean, a SoundCloud clone, is an online audio distribution platform and mus
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in
 
-### 2. A production README
+### 2. Hosting on Heroku
 
-### 3. Hosting on Heroku
-
-### 4. Song CRUD
+### 3. Song CRUD
   + Users can upload, view, edit, and delete tracks.
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
 
-### 5. Playing songs with progress bar with continuous play
+### 4. Playing songs with progress bar with continuous play
   + Users can seamlessly listen to the same track while browsing through different pages.
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Comments
+### 5. Comments
   + Logged-in users can add comments to specific tracks.
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
 
-### 7. User pages
+### 6. User pages
   + Signed-up users have their own user page.
   + Adequate styling
   + Smooth, bug-free navigation
   + Adequate and appropriate seeds to demonstrate the feature
+
+### 7. A production README
