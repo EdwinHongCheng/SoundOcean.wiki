@@ -41,6 +41,7 @@
 + index on `[:liker_id, :track_id], unique: true`
 
 ## `comments`
+| column name         | data type | details                        |
 |:--------------------|:---------:|:-------------------------------|
 | `id`                | integer   | not null, primary key          |
 | `body`              | string    | not null                       |
