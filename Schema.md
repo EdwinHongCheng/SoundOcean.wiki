@@ -28,14 +28,28 @@
 + index on `[:track_title, :creator_id], unique: true`
 
 ## `likes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `track_id`        | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name        | data type | details                        |
+|:-------------------|:---------:|:-------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `liker_id`         | integer   | not null, indexed, foreign key |
+| `track_id`         | integer   | not null, indexed, foreign key |             
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
 
-+ `user_id` references `users`  
++ `liker_id` references `users`  
 + `track_id` references `tracks`
-+ index on `[:track_id, :user_id], unique: true`
++ index on `[:liker_id, :track_id], unique: true`
+
+## `comments`
+|:--------------------|:---------:|:-------------------------------|
+| `id`                | integer   | not null, primary key          |
+| `body`              | string    | not null                       |
+| `track_id`          | integer   | not null, indexed, foreign key |  
+| `author_id`         | integer   | not null, indexed, foreign key |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
++ `track_id` references `tracks`
++ `author_id` references `users`
++ index on `track_id`
++ index on `author_id`
