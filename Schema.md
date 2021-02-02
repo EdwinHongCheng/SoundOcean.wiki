@@ -19,7 +19,7 @@
 | column name   | data type | details               |
 |:--------------|:---------:|:----------------------|
 | `id`          | integer   | not null, primary key |
-| `track title` | string    | not null, indexed     |
-| `creator id`  | integer   | not null, indexed     |
-| `created at`  | datetime  | not null              |
-| `updated at`  | datetime  | not null              |
+| `track_title` | string    | not null, indexed     |
+| `creator_id`  | integer   | not null, indexed     |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
