@@ -14,3 +14,12 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
+
+## `tracks`
+| column name   | data type | details               |
+|:--------------|:---------:|:----------------------|
+| `id`          | integer   | not null, primary key |
+| `track title` | string    | not null, indexed     |
+| `creator id`  | integer   | not null, indexed     |
+| `created at`  | datetime  | not null              |
+| `updated at`  | datetime  | not null              |
