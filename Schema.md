@@ -23,3 +23,7 @@
 | `creator_id`  | integer   | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
+
++ `creator_id` references `users`
++ index on `track_title`
++ index on `creator_id`
