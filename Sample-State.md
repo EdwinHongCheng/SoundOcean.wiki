@@ -7,15 +7,16 @@
                 comments: {},
 	},
 	session: {
-		currentUser: 1
+		currentUser: {
+                        id: 19,
+                }
 	},
 	ui: {
 		loading: true/false
 	},
 	errors: {
-		userErrors: [],
-		sessionErrors: [],
-		trackErrors: []
+		sessionErrors: ["Incorrect username/password combination"],
+		trackErrors: ["Must upload an audio file."]
 	}
 }
 ```
