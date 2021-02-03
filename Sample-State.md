@@ -11,7 +11,13 @@
         username: "razerbeam",
       },
     tracks: {},
-    likes: {},
+    likes: {
+      1: {
+        id: 1,
+        liker_id: 4,
+        track_id: 7
+      }
+    }
     comments: {},
   },
   session: {
