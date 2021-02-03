@@ -8,7 +8,7 @@
   },
   session: {
     currentUser: {
-      id: 19,
+      id: 19
     }
   },
   ui: {
