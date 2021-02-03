@@ -7,3 +7,5 @@ Welcome to the SoundOcean wiki!
 + [Schema](Schema)
 
 + [Sample State](Sample-State)
+
++ [Routes](Routes)
