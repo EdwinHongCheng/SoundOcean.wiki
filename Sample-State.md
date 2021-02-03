@@ -1,7 +1,15 @@
 ```js
 {
   entities: {
-    users: {},
+    users: {
+      4: {
+        id: 4,
+        username: "everfall",
+      },
+      99: {
+        id: 99,
+        username: "razerbeam",
+      },
     tracks: {},
     likes: {},
     comments: {},
