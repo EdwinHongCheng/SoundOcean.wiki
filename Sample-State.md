@@ -1,3 +1,4 @@
+```js
 {
 	entities: {
 		users: {},
@@ -17,3 +18,4 @@
 		trackErrors: []
 	}
 }
+```
