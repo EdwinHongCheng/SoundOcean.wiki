@@ -16,16 +16,16 @@
 + index on `session_token, unique: true`
 
 ## `tracks`
-| column name   | data type | details                        |
-|:--------------|:---------:|:-------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `track_title` | string    | not null, indexed              |
-| `creator_id`  | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name  | data type | details                        |
+|:-------------|:---------:|:-------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `title`      | string    | not null, indexed              |
+| `creator_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 + `creator_id` references `users`
-+ index on `[:track_title, :creator_id], unique: true`
++ index on `[:title, :creator_id], unique: true`
 
 ## `likes`
 | column name        | data type | details                        |
