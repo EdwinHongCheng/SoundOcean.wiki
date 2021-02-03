@@ -22,7 +22,7 @@
         title: "Reflection Eternal",
         creator_id: 69
       }
-    }
+    },
     likes: {
       1: {
         id: 1,
