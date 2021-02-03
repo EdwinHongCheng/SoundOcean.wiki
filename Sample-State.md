@@ -11,7 +11,18 @@
         username: "razerbeam",
       }
     },
-    tracks: {},
+    tracks: {
+      12: {
+        id: 7,
+        title: "Counting Stars",
+        creator_id: 101
+      },
+      25: {
+        id: 25,
+        title: "Reflection Eternal",
+        creator_id: 69
+      }
+    }
     likes: {
       1: {
         id: 1,
@@ -22,14 +33,14 @@
     comments: {
       1: {
         id: 1,
-        body: "listening to this on repeat :)",
+        body: "Listening to this on repeat :)",
         track_id: 7,
         author_id: 4
       },
       2: {
         id: 2,
-        body: "what instrument is that?",
-        track_id: 7,
+        body: "Amazing as always",
+        track_id: 25,
         author_id: 99
       }
     } 
