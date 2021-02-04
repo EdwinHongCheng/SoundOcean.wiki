@@ -16,7 +16,7 @@
 
 ### `tracks`
 
-+ `GET /api/users/:creatorId/tracks` - returns all tracks by a specific creator
++ `GET /api/users/:user_id/tracks` - returns all tracks by a specific creator
 + `GET /api/tracks/:id` - returns a specific track's info
 + `POST /api/tracks/` - creates a track
 + `DELETE /api/tracks/:id` - deletes a track
