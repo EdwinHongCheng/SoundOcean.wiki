@@ -20,5 +20,3 @@
 + `GET /api/tracks/:id` - returns a specific track's info
 + `POST /api/tracks/` - creates a track
 + `DELETE /api/tracks/:id` - deletes a track
-
-### `comments`
