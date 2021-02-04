@@ -25,7 +25,7 @@
 | `updated_at` | datetime  | not null                       |
 
 + `creator_id` references `users`
-+ index on `[:title, :creator_id], unique: true`
++ index on `[:creator_id, :title], unique: true`
 
 ## `likes`
 | column name        | data type | details                        |
