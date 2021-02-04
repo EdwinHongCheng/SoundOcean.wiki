@@ -14,9 +14,6 @@
 + `POST /api/session` - logs in a user
 + `DELETE /api/session` - logs out a user
 
-
 ### `tracks`
-
-### `likes`
 
 ### `comments`
