@@ -9,3 +9,5 @@ Welcome to the SoundOcean wiki!
 + [Sample State](Sample-State)
 
 + [Backend Routes](Backend-Routes)
+
++ [Frontend Routes](Frontend-Routes)
