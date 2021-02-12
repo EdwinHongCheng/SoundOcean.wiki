@@ -1,5 +1,7 @@
 Welcome to the SoundOcean wiki!
 
+Check it out here: https://soundocean.herokuapp.com/#/
+
 [SoundOcean Live]()
 
 + [MVP List](MVP-List)
