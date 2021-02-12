@@ -2,7 +2,7 @@ Welcome to the SoundOcean wiki!
 
 Check it out here: https://soundocean.herokuapp.com/#/
 
-[SoundOcean Live]()
+[SoundOcean Live](https://soundocean.herokuapp.com/#/)
 
 + [MVP List](MVP-List)
 
