@@ -1,6 +1,5 @@
 ## Frontend Routes
-+ `/login`
-+ `/signup`
++ `/` - front page (can log in and sign up) 
 + `/discover` - homepage
 + `/users/:user_id` - user profile
 + `/upload` - create a new track
