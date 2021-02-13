@@ -40,6 +40,7 @@
 + `liker_id` references `users`  
 + `track_id` references `tracks`
 + index on `[:liker_id, :track_id], unique: true`
++ index on `:track_id`
 
 ## `comments`
 | column name         | data type | details                        |
