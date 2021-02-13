@@ -26,6 +26,7 @@
 
 + `creator_id` references `users`
 + index on `[:creator_id, :title], unique: true`
++ index on `:title`
 
 ## `likes`
 | column name        | data type | details                        |
