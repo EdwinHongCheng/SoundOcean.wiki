@@ -12,7 +12,7 @@
       }
     },
     tracks: {
-      12: {
+      7: {
         id: 7,
         title: "Counting Stars",
         creator_id: 101
