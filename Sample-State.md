@@ -55,7 +55,7 @@
   },
   errors: {
     sessionErrors: ["Incorrect username/password combination"],
-    trackErrors: ["Must upload an audio file."]
+    trackErrors: ["Title can't be blank"]
   }
 }
 ```
