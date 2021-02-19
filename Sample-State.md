@@ -51,7 +51,7 @@
     }
   },
   ui: {
-    loading: true/false
+    isPlaying: true
   },
   errors: {
     sessionErrors: ["Incorrect username/password combination"],
