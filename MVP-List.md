@@ -9,7 +9,7 @@ SoundOcean, a SoundCloud clone, is an online audio distribution platform and mus
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in
 
-### 3. Song CRUD (2 days)
+### 3. Track CRUD (2 days)
   + Users can upload, view, edit, and delete tracks.
   + Adequate styling
   + Smooth, bug-free navigation
